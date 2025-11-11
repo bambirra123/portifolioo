@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-br" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bernardo Bambirra Pereira Lima — Portfólio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="scripts.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__brand">
+      <span class="avatar">B</span>
+      <strong>Bernardo Bambirra</strong>
+    </div>
+
+    <nav class="nav__links">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+      <!-- Currículo no menu (abre o PDF que você enviou) -->
+      <a class="btn-outline" href="./Currículo Bernardo Bambirra.pdf" target="_blank" rel="noopener">Currículo</a>
+      <button id="themeToggle" class="toggle" aria-label="Alternar tema">Tema</button>
+    </nav>
+  </header>
+
+  <main id="inicio" class="hero container">
+    <div class="hero__copy">
+      <p class="eyebrow">17 anos • Belo Horizonte–MG • COTEMIG (EM Técnico)</p>
+      <h1 class="hero__title">
+        Criando resultados com <span class="grad">visão</span>, <span class="grad">intenção</span> e <span class="grad">exatidão.</span>.
+      </h1>
+
+      <p class="hero__desc">
+        Aluno técnico no COTEMIG, com nível intermediário em C#, HTML, CSS, SQL e Pacote Office. Busco estágio para aprender mais na prática e colaborar com disciplina e compromisso.
+      </p>
+
+      <div class="hero__cta">
+        <a class="btn" href="#contato">Fale comigo</a>
+        <a class="btn-soft" href="mailto:bbambirra82@gmail.com">E-mail</a>
+        <a class="btn-soft" href="" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn-soft" href="https://www.instagram.com/bernardo.lma__" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn-soft" href="https://wa.me/5531983006852" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <figure class="hero__photo">
+      <!-- coloque a foto em /img/bernardo.jpg -->
+      <img src="img/bernardo.jpeg" alt="Foto de Bernardo" />
+      <figcaption class="badge">Disponível para estágio</figcaption>
+    </figure>
+  </main>
+
+  <section id="sobre" class="container section">
+    <h2>// Sobre</h2>
+    <div class="about">
+      <div class="about__text card">
+        <h3>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h3>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+          dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+          ex ea commodo consequat.
+        </p>
+      </div>
+
+      <div class="about__facts">
+        <div class="fact card">
+          <span class="fact__label">Idade</span>
+          <span class="fact__value">17</span>
+        </div>
+        <div class="fact card">
+          <span class="fact__label">Cidade</span>
+          <span class="fact__value">Belo Horizonte–MG</span>
+        </div>
+        <div class="fact card">
+          <span class="fact__label">Escola</span>
+          <span class="fact__value">COTEMIG — EM Técnico</span>
+        </div>
+        <div class="fact card">
+          <span class="fact__label">Idiomas</span>
+          <span class="fact__value">Inglês (intermediário)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="habilidades" class="container section">
+    <h2>// Habilidades</h2>
+    <p class="section__hint">Nível atual de conhecimento (intermediário).</p>
+
+    <div class="skills-grid">
+      <!-- Cada skill com conic-gradient + valor acessível em data-level -->
+      <div class="skill card">
+        <div class="ring" data-level="75"><span>C#</span></div>
+        <h3>C# <small>(intermediário)</small></h3>
+      </div>
+
+      <div class="skill card">
+        <div class="ring" data-level="75"><span>HTML</span></div>
+        <h3>HTML <small>(intermediário)</small></h3>
+      </div>
+
+      <div class="skill card">
+        <div class="ring" data-level="75"><span>CSS</span></div>
+        <h3>CSS <small>(intermediário)</small></h3>
+      </div>
+
+      <div class="skill card">
+        <div class="ring" data-level="70"><span>SQL</span></div>
+        <h3>SQL <small>(intermediário)</small></h3>
+      </div>
+
+      <div class="skill card">
+        <div class="ring" data-level="70"><span>Office</span></div>
+        <h3>Pacote Office <small>(intermediário)</small></h3>
+      </div>
+    </div>
+
+    <ul class="bars">
+      <li><span>HTML</span><i style="--p:0.75"></i></li>
+      <li><span>CSS</span><i style="--p:0.75"></i></li>
+      <li><span>C#</span><i style="--p:0.75"></i></li>
+      <li><span>SQL</span><i style="--p:0.70"></i></li>
+      <li><span>Office</span><i style="--p:0.70"></i></li>
+    </ul>
+  </section>
+
+  <section id="projetos" class="container section">
+    <h2>// Projetos</h2>
+    <div class="projects">
+      <div class="card empty">
+        <p>Sem projetos por enquanto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="container section">
+    <h2>// Contatos</h2>
+
+    <div class="contacts">
+      <a class="pill" href="mailto:bernardocarvalhopena@gmail.com" aria-label="Enviar e-mail">E-mail</a>
+      <a class="pill" href="https://wa.me/553193006852" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
+      <a class="pill" href="" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <a class="pill" href="https://www.instagram.com/bernardo.lma__" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+      <a class="pill pill-outline" href="./Currículo Bernardo Bambirra.pdf" target="_blank" rel="noopener" aria-label="Abrir currículo">Currículo (PDF)</a>
+    </div>
+
+    <form class="form card" onsubmit="event.preventDefault();openModal('#okModal')">
+      <div class="grid">
+        <label>Nome
+          <input type="text" required placeholder="Seu nome" />
+        </label>
+        <label>Telefone
+          <input type="tel" required inputmode="tel" placeholder="(31) 9 0000-0000" />
+        </label>
+        <label>E-mail
+          <input type="email" required placeholder="voce@email.com" />
+        </label>
+        <label>Mensagem
+          <textarea rows="4" maxlength="300" placeholder="Como posso ajudar?"></textarea>
+        </label>
+      </div>
+      <button class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 Bernardo Bambirra — Portfólio</small>
+    </div>
+  </footer>
+
+  <!-- Modal simples para confirmar envio -->
+  <dialog id="okModal" class="modal">
+    <div class="modal__box">
+      <h3>Mensagem enviada ✅</h3>
+      <p>Obrigado pelo contato! Vou te responder em breve.</p>
+      <button class="btn" onclick="closeModal('#okModal')">Fechar</button>
+    </div>
+  </dialog>
+</body>
+</html>
